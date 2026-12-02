@@ -3098,7 +3098,7 @@
 
 
 
- {
+  {
   "Airline": "6E",
   "Quota": 8,
   "Quarter": "2026-Q4",
@@ -3190,7 +3190,7 @@
  },
  {
   "Airline": "F3",
-  "Quota": 52,
+  "Quota": 53,
   "Quarter": "2026-Q4",
   "Notes": ""
  },
@@ -3364,7 +3364,7 @@
  },
  {
   "Airline": "RX",
-  "Quota": 8,
+  "Quota": 0,
   "Quarter": "2026-Q4",
   "Notes": ""
  },
@@ -3382,7 +3382,7 @@
  },
  {
   "Airline": "SV",
-  "Quota": 192,
+  "Quota": 195,
   "Quarter": "2026-Q4",
   "Notes": ""
  },
@@ -3424,7 +3424,7 @@
  },
  {
   "Airline": "W9",
-  "Quota": 2,
+  "Quota": 3,
   "Quarter": "2026-Q4",
   "Notes": ""
  },
@@ -3436,7 +3436,7 @@
  },
  {
   "Airline": "XY",
-  "Quota": 58,
+  "Quota": 61,
   "Quarter": "2026-Q4",
   "Notes": ""
  },

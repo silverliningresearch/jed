@@ -4460,517 +4460,523 @@
  },
 
 
+ 
+
  {
   "Dest": "ABT",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ADD",
-  "Quota": 5,
+  "Quota": 5.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ADE",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ADJ",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "AHB",
-  "Quota": 15,
+  "Quota": 16.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "AJF",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ALG",
-  "Quota": 5,
+  "Quota": 5.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ALY",
-  "Quota": 5,
+  "Quota": 5.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "AMD",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "AMM",
-  "Quota": 7,
+  "Quota": 7.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "AMS",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "AQI",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ATH",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ATZ",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "AUH",
-  "Quota": 6,
+  "Quota": 6.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "BAH",
-  "Quota": 4,
+  "Quota": 4.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "BCN",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "BEY",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "BHH",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "BKK",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "BLR",
-  "Quota": 4,
+  "Quota": 4.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "BOM",
-  "Quota": 9,
+  "Quota": 9.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "BRU",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "BWN",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "CAI",
-  "Quota": 45,
+  "Quota": 45.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "CAN",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "CCJ",
-  "Quota": 3,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "CDG",
-  "Quota": 3,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "CGK",
-  "Quota": 15,
+  "Quota": 15.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "CGP",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "CMN",
-  "Quota": 6,
+  "Quota": 6.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "COK",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "CZL",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "DAC",
-  "Quota": 9,
+  "Quota": 9.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "DAM",
-  "Quota": 3,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "DEL",
-  "Quota": 5,
+  "Quota": 5.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "DMM",
-  "Quota": 22,
+  "Quota": 22.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "DOH",
-  "Quota": 13,
+  "Quota": 13.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "DXB",
-  "Quota": 23,
+  "Quota": 23.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "EAM",
-  "Quota": 0,
+  "Quota": 0.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ELQ",
-  "Quota": 13,
+  "Quota": 5.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ESB",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "FCO",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "GIZ",
-  "Quota": 0,
+  "Quota": 0.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "GVA",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "GYD",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "HAK",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "HAS",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "HKT",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "HMB",
-  "Quota": 3,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "HOF",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "HRG",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "HYD",
-  "Quota": 4,
+  "Quota": 4.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "IAD",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ISB",
-  "Quota": 9,
+  "Quota": 10.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "IST",
-  "Quota": 12,
+  "Quota": 13.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "JFK",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "KAN",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "KBL",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "KHI",
-  "Quota": 10,
+  "Quota": 10.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "KNO",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "KRT",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "KUL",
-  "Quota": 10,
+  "Quota": 10.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "KWI",
-  "Quota": 8,
+  "Quota": 8.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "LGW",
-  "Quota": 2,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "LHE",
-  "Quota": 10,
+  "Quota": 10.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "LHR",
-  "Quota": 3,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "LKO",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "MAD",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "MAN",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "MCT",
-  "Quota": 6,
+  "Quota": 6.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "MED",
-  "Quota": 4,
+  "Quota": 5.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "MJI",
-  "Quota": 3,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "MLE",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "MNL",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "MRU",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "MUX",
-  "Quota": 6,
+  "Quota": 6.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "MXP",
-  "Quota": 3,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "NBO",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ORN",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "PEW",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "PZU",
-  "Quota": 3,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "RAE",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "RBA",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "RUH",
-  "Quota": 87,
+  "Quota": 87.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "SAW",
-  "Quota": 6,
+  "Quota": 6.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "SHJ",
-  "Quota": 3,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "SIN",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "SKT",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "SPX",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "SSH",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "SUB",
-  "Quota": 3,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "TAS",
-  "Quota": 2,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "TUN",
-  "Quota": 4,
+  "Quota": 4.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "TUU",
-  "Quota": 9,
+  "Quota": 9.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ULH",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "UPG",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "URY",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "YYZ",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ZYL",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "ASM",
-  "Quota": 1,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
   "Dest": "IXE",
-  "Quota": 1,
+  "Quota": 1.0,
+  "Quarter": "2026-Q4"
+ },
+ {
+  "Dest": "",
+  "Quota": "",
   "Quarter": "2026-Q4"
  }
-
 ]    
 
  `;

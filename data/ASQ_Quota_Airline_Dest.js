@@ -4254,7 +4254,7 @@
 
 
 
-   {
+  {
   "Airline_Dest": "6E-BOM",
   "Quota": 4.0,
   "Quarter": "2026-Q4",
@@ -4316,7 +4316,7 @@
  },
  {
   "Airline_Dest": "F3-AHB",
-  "Quota": 5.0,
+  "Quota": 6.0,
   "Quarter": "2026-Q4",
   "Notes": ""
  },
@@ -4526,7 +4526,7 @@
  },
  {
   "Airline_Dest": "SV-ISB",
-  "Quota": 8.0,
+  "Quota": 9.0,
   "Quarter": "2026-Q4",
   "Notes": ""
  },
@@ -4544,7 +4544,7 @@
  },
  {
   "Airline_Dest": "SV-IST",
-  "Quota": 4.0,
+  "Quota": 5.0,
   "Quarter": "2026-Q4",
   "Notes": ""
  },
@@ -4556,7 +4556,7 @@
  },
  {
   "Airline_Dest": "SV-MED",
-  "Quota": 4.0,
+  "Quota": 5.0,
   "Quarter": "2026-Q4",
   "Notes": ""
  },
@@ -4730,7 +4730,7 @@
  },
  {
   "Airline_Dest": "RX-ELQ",
-  "Quota": 8.0,
+  "Quota": 0.0,
   "Quarter": "2026-Q4",
   "Notes": ""
  }
