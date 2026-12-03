@@ -4461,8 +4461,7 @@
 
 
  
-
- {
+{
   "Dest": "ABT",
   "Quota": 1.0,
   "Quarter": "2026-Q4"
@@ -4504,7 +4503,7 @@
  },
  {
   "Dest": "AMD",
-  "Quota": 2.0,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
@@ -4519,7 +4518,7 @@
  },
  {
   "Dest": "AQI",
-  "Quota": 1.0,
+  "Quota": 0.0,
   "Quarter": "2026-Q4"
  },
  {
@@ -4559,7 +4558,7 @@
  },
  {
   "Dest": "BKK",
-  "Quota": 1.0,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
@@ -4569,7 +4568,7 @@
  },
  {
   "Dest": "BOM",
-  "Quota": 9.0,
+  "Quota": 6.0,
   "Quarter": "2026-Q4"
  },
  {
@@ -4584,7 +4583,7 @@
  },
  {
   "Dest": "CAI",
-  "Quota": 45.0,
+  "Quota": 46.0,
   "Quarter": "2026-Q4"
  },
  {
@@ -4594,7 +4593,7 @@
  },
  {
   "Dest": "CCJ",
-  "Quota": 3.0,
+  "Quota": 2.0,
   "Quarter": "2026-Q4"
  },
  {
@@ -4619,7 +4618,7 @@
  },
  {
   "Dest": "COK",
-  "Quota": 2.0,
+  "Quota": 1.0,
   "Quarter": "2026-Q4"
  },
  {
@@ -4639,7 +4638,7 @@
  },
  {
   "Dest": "DEL",
-  "Quota": 5.0,
+  "Quota": 4.0,
   "Quarter": "2026-Q4"
  },
  {
@@ -4649,7 +4648,7 @@
  },
  {
   "Dest": "DOH",
-  "Quota": 13.0,
+  "Quota": 14.0,
   "Quarter": "2026-Q4"
  },
  {
@@ -4884,7 +4883,7 @@
  },
  {
   "Dest": "RUH",
-  "Quota": 87.0,
+  "Quota": 90.0,
   "Quarter": "2026-Q4"
  },
  {
@@ -4924,7 +4923,7 @@
  },
  {
   "Dest": "TAS",
-  "Quota": 2.0,
+  "Quota": 3.0,
   "Quarter": "2026-Q4"
  },
  {

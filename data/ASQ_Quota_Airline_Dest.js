@@ -4253,8 +4253,7 @@
 
 
 
-
-  {
+{
   "Airline_Dest": "6E-BOM",
   "Quota": 4.0,
   "Quarter": "2026-Q4",
@@ -4263,6 +4262,18 @@
  {
   "Airline_Dest": "6E-DEL",
   "Quota": 4.0,
+  "Quarter": "2026-Q4",
+  "Notes": ""
+ },
+ {
+  "Airline_Dest": "AI-BOM",
+  "Quota": 0.0,
+  "Quarter": "2026-Q4",
+  "Notes": ""
+ },
+ {
+  "Airline_Dest": "AI-DEL",
+  "Quota": 0.0,
   "Quarter": "2026-Q4",
   "Notes": ""
  },
@@ -4322,7 +4333,7 @@
  },
  {
   "Airline_Dest": "F3-CAI",
-  "Quota": 4.0,
+  "Quota": 5.0,
   "Quarter": "2026-Q4",
   "Notes": ""
  },
@@ -4436,7 +4447,25 @@
  },
  {
   "Airline_Dest": "QP-BOM",
-  "Quota": 5.0,
+  "Quota": 0.0,
+  "Quarter": "2026-Q4",
+  "Notes": ""
+ },
+ {
+  "Airline_Dest": "QP-AMD",
+  "Quota": 0.0,
+  "Quarter": "2026-Q4",
+  "Notes": ""
+ },
+ {
+  "Airline_Dest": "QP-CCJ",
+  "Quota": 0.0,
+  "Quarter": "2026-Q4",
+  "Notes": ""
+ },
+ {
+  "Airline_Dest": "QP-COK",
+  "Quota": 0.0,
   "Quarter": "2026-Q4",
   "Notes": ""
  },
@@ -4651,6 +4680,12 @@
   "Notes": ""
  },
  {
+  "Airline_Dest": "SV-AQI",
+  "Quota": 0.0,
+  "Quarter": "2026-Q4",
+  "Notes": ""
+ },
+ {
   "Airline_Dest": "SV-AUH",
   "Quota": 4.0,
   "Quarter": "2026-Q4",
@@ -4718,6 +4753,12 @@
  },
  {
   "Airline_Dest": "XY-DXB",
+  "Quota": 4.0,
+  "Quarter": "2026-Q4",
+  "Notes": ""
+ },
+ {
+  "Airline_Dest": "XY-TUU",
   "Quota": 4.0,
   "Quarter": "2026-Q4",
   "Notes": ""
