@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JED - Brand Health Survey</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+
+<style>
+  
+  /* h1 {text-align: center;}
+  h2 {text-align: center;}
+ */
+.button {
+  background-color: #4CAF50; /* Green */
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  width: 300px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.red {background-color: #f44336;;} /* Red */
+.blue {background-color: #0693e3;} /* Blue */ 
+
+</style>
+
+
+</head>
+<body>
+
+  <script>
+    function start_new_interview() {
+      console.log("start_new_interview");
+      window.localStorage.clear();
+
+      let url = "https://silverliningresearch.github.io/jed/V2/bht/survey?token=" + (new URLSearchParams(window.location.search).get('token') || '');
+      window.location.href = url;
+    }
+
+    function resume_curent_interview() {
+      console.log("resume_curent_interview");
+      let url = "https://silverliningresearch.github.io/jed/V2/bht/survey?token=" + (new URLSearchParams(window.location.search).get('token') || '');
+      window.location.href = url;
+    }
+
+</script>
+
+<script>
+      document.addEventListener('DOMContentLoaded', function() {
+          
+          // --- Helper: Display current parameter on the page for testing ---
+          const paramName = 'token'; // The parameter we are looking for
+          const currentParams = new URLSearchParams(window.location.search);
+          const currentParamValue = currentParams.get(paramName);
+          const statusBox = document.getElementById('status-box');
+          
+          // --- Core Logic: Pass parameter on click ---
+          const links = document.querySelectorAll('.pass-param');
+
+          links.forEach(link => {
+              link.addEventListener('click', function(event) {
+                  event.preventDefault(); // Stop normal click behavior
+                  
+                  const urlParams = new URLSearchParams(window.location.search);
+                  const paramValue = urlParams.get(paramName);
+                  
+                  // Build destination URL
+                  const destinationUrl = new URL(this.href);
+                  
+                  if (paramValue) {
+                      // Append the parameter to the clicked link's destination
+                      destinationUrl.searchParams.set(paramName, paramValue);
+                  } else {
+                      alert("Note: No parameter found in current URL, opening standard link.");
+                  }
+                  
+                  // Navigate to the new URL
+                  if (this.target === '_blank') {
+                      window.open(destinationUrl.toString(), '_blank'); // Opens in new tab
+                  } else {
+                      window.location.href = destinationUrl.toString(); // Opens in same tab
+                  }
+              });
+          });
+
+      });
+  </script>
+
+  <!-- <h2>BER PASSENGER SURVEY</h2> -->
+  </br>
+  </br>
+  <button onclick="start_new_interview()" class="button red">Start a new interview</button>
+  <button onclick="resume_curent_interview()" class="button blue">Resume the current interview </button>
+
+  <p>
+	</br>
+    *<strong>Resume the current interview</strong> will continue from the last question in the current interview.</br>
+	</br></br></br>  
+  </p>
+
+
+  <div style="background-color: lightblue;">
+  </br>
+  </div> 
+
+</body>
+</html>
+
+

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+
+</head>
+<body>
+  <script>
+    console.log("restart interview");
+    localStorage.clear();
+    let token = new URLSearchParams(window.location.search).get('token') || '';
+    let url = "https://silverliningresearch.github.io/jed/V2/Arr/survey?token=" + token;
+    window.location.href = url;
+</script>
+
+
+</body>
+</html>
+
+
