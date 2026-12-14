@@ -84,7 +84,7 @@ function initCurrentTimeVars_asq() {
   switch(currentQuarter) {
     case "2026-Q4":
     default:
-      total_quota_asq = 900; 
+      total_quota_asq = 350; 
       break;
   }
 }
