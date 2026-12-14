@@ -110,20 +110,23 @@
     // Load data scripts based on configuration
     async function loadDataScripts() {
       // Build URLs with or without token
-      let flightListUrl;
+      let flightListUrl, airportListUrl;
 
       if (requiresToken && userToken) {
         // Primary server with token
         flightListUrl = `${dataSourceBase}/${prj}/JED_departures_flight_list.js?token=${userToken}`;
+        airportListUrl = `${dataSourceBase}/${prj}/airport_list.js?token=${userToken}`;
       } else {
         // Fallback GitHub repository without token
         flightListUrl = `${dataSourceBase}/${prj}/JED_departures_flight_list.js`;
+        airportListUrl = `${dataSourceBase}/${prj}/airport_list.js`;
       }
 
       // Load remote data scripts via fetch+eval to bypass MIME type restriction
       try {
         console.log('Loading script:', flightListUrl);
         await fetchAndEval(flightListUrl);
+        await fetchAndEval(airportListUrl);
 
         console.log('Remote data scripts loaded successfully');
 
