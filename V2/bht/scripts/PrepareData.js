@@ -109,6 +109,13 @@ function initCurrentTimeVars() {
       total_quota = 334;
       currentQuarter = "2026-Q4";
       break;   
+    
+    case "2027-01":      
+    case "2027-02":      
+    case "2027-03":          
+      total_quota = 334;
+      currentQuarter = "2027-Q1";
+      break; 
 
       default:
       total_quota = 334;
