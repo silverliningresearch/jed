@@ -214,6 +214,13 @@
           const listSearchHandler = () => {
             console.log("Current Page Index: ", api.fn.getCurrentPageIndex() );
             
+            if ( api.fn.getCurrentPageIndex()==0) {
+              const queryString = window.location.search;
+              const urlParams = new URLSearchParams(queryString);
+              const tmptoken = urlParams.get('token');
+              api.fn.answers({user_token: tmptoken});
+            }
+
             if (api.fn.getCurrentPageIndex()==5) {
               api.fn.answers({airport_code: ""});
               api.fn.answers({airline_code: ""}); 
