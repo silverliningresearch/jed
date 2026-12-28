@@ -47,7 +47,11 @@
         setTimeout(() => {
           const listSearchHandler = () => {
             console.log("Current Page Index: ", api.fn.getCurrentPageIndex() );
-            
+
+            if (api.fn.getCurrentPageIndex()==0) {
+              api.fn.answers({user_token: "temp9f4ec-cca4-4f89-b053-0a5f1e71ffd6jan"});
+            }
+
             if (api.fn.getCurrentPageIndex()==5) {
               api.fn.answers({airport_code: ""});
               api.fn.answers({airline_code: ""}); 
