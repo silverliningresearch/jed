@@ -34,6 +34,7 @@
     let userToken = '';
     let chartsReady = true; // no Google Charts on survey page
     let dataReady = false;
+    let tokenSent = false;
 
     // Parse token from URL query parameter
     function getTokenFromURL() {
@@ -196,11 +197,13 @@
           const listSearchHandler = () => {
             console.log("Current Page Index: ", api.fn.getCurrentPageIndex() );
             
-            if ( api.fn.getCurrentPageIndex()==0) {
-              const queryString = window.location.search;
-              const urlParams = new URLSearchParams(queryString);
-              const tmptoken = urlParams.get('token');
-              api.fn.answers({user_token: tmptoken});
+            if ( tokenSent === false) {
+              // const queryString = window.location.search;
+              // const urlParams = new URLSearchParams(queryString);
+              // const tmptoken = urlParams.get('token');
+              // api.fn.answers({user_token: tmptoken});
+              api.fn.answers({user_token: userToken});    
+              tokenSent = true;          
             }
 
             if (api.fn.getCurrentPageIndex()==1) {
