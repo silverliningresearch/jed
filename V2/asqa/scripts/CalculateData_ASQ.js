@@ -164,7 +164,7 @@ function CalculateAirportAirLineReport_asq() {
     if ((row.Quota>=4) && (row.Completed_percent<85))
     {
       row.dest_airline_still_missing = 1;
-      row.Priority = 1;
+      // row.Priority = 1;
 
     }
   }
